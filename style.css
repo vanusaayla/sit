@@ -1,0 +1,77 @@
+body {
+    font-family: sans-serif;
+    padding-top: 0;
+}
+
+section {}
+
+#cabeçalho {
+    background-image: url("./assets/background/background.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: rgba(77, 13, 239, 0.5);
+}
+
+#logo {
+    width: 245px;
+    height: 241px;
+    border-radius: 50%;
+}
+
+.navbar {}
+
+.navbar-nav.nav-link.active {
+    font-weight: bold;
+}
+
+main h2 {
+    margin-bottom: 1.5rem;
+    color: #e4980b;
+    border-bottom: 2px solid #f92bdd;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+main hr {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(73, 213, 34, 0.1);
+    transition: transform 03s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(227, 13, 13, 0.2);
+}
+
+#contato a,
+#redes a.btn {
+    text-decoration: none;
+}
+
+#contato a:hover,
+#redes a.btn:hover {
+    text-decoration: underline;
+}
+
+.sacial-links-main i {
+    margin-right: 5px;
+}
+
+footer {}
+
+.footer-social-links a {
+    transition: opacity 0.3s ease;
+    text-decoration: none;
+}
+
+.footer-social-links a:hover {
+    opacity: 0.8;
+}
+
+.footer-social-links i {}

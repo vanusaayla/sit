@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<!-- Declara que o documento é um HTML5, informando ao navegador o tipo de documento a ser renderizado -->
+
+<html lang="pt-br">
+<!-- Define o elemento raiz do documento HTML e especifica o idioma como português do Brasil -->
+
+<head>
+    <!-- Inicia a seção de metadados do documento, que contém informações sobre a página -->
+
+    <meta charset="UTF-8">
+    <!-- Define a codificação de caracteres como UTF-8, permitindo a exibição correta de caracteres especiais -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configura a página para ser responsiva, ajustando a largura ao dispositivo e definindo a escala inicial como 1.0 -->
+
+    <title>Perfil Profissional -[Vanusa] </title>
+    <!-- Define o título da página exibido na aba do navegador, personalizado com o nome do usuário -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Inclui o arquivo CSS minificado do Bootstrap 5.3.8 a partir de um CDN para estilização da página -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Inclui a biblioteca de ícones do Bootstrap para uso de ícones vetoriais na página -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!-- Inclui a biblioteca Font Awesome para ícones adicionais, como os de redes sociais -->
+
+    <link rel="stylesheet" href="./style.css">
+    <!-- Inclui um arquivo CSS local personalizado (style.css) para estilos adicionais da página -->
+
+</head>
+</header>
+
+
+<style>
+    .navbar-nav .nav-link {
+        color: #16ca58;
+        /* Cor branca para o link */
+        transition: color 0.3s ease;
+        /* Transição suave */
+    }
+
+    .navbar-nav .nav-link:hover {
+        color: #14d6d3;
+        /* Cor dourada no hover */
+    }
+</style>
+<!-- Fecha a seção de metadados -->
+
+<body>
+    <!-- Inicia o corpo do documento, onde o conteúdo visível da página é definido -->
+
+    <header id="cabecalho" class="text-white text-center">
+        <!-- Define o cabeçalho da página com ID "cabecalho", texto branco e centralizado -->
+
+        <div class="container d-flex flex-column align-items-center py-5">
+            <!-- Cria um contêiner Bootstrap com flexbox, alinhando itens verticalmente e centralizando com padding vertical de 5 -->
+
+            <img src="logo.png" alt="Logotipo [Seu Nome]" id="logo" class="mb-3">
+            <!-- Exibe uma imagem (logo) com texto alternativo, ID "logo" e margem inferior de 3 -->
+
+            <h1>[Vanusa santos da silva pereira]</h1>
+            <!-- Exibe o nome completo do usuário como um título principal (h1) -->
+
+            <p class="lead">[Micro emprendedora]</p>
+            <!-- Exibe a profissão ou título do usuário com a classe Bootstrap "lead" para destaque -->
+
+        </div>
+        <!-- Fecha o contêiner do cabeçalho -->
+
+    </header>
+    <!-- Fecha o cabeçalho -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <!-- Cria uma barra de navegação Bootstrap expansível, com fundo escuro e fixada no topo da página -->
+
+        <div class="container">
+            <!-- Contêiner Bootstrap para centralizar e limitar a largura do conteúdo da navegação -->
+
+            <a class="navbar-brand" href="#"><i class="bi bi-person-circle"></i> Perfil </a>
+            <!-- Define o logotipo/marca da barra de navegação com um ícone de pessoa e texto "Perfil" -->
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <!-- Botão de alternância para dispositivos móveis, que expande/recolhe o menu de navegação -->
+
+                <span class="navbar-toggler-icon"></span>
+                <!-- Ícone do botão de alternância (ícone de "hambúrguer") -->
+
+            </button>
+            <!-- Fecha o botão de alternância -->
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Define a seção colapsável do menu, que aparece/desaparece ao clicar no botão de alternância -->
+
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <!-- Lista de itens de navegação alinhada à direita (ms-auto) com margens ajustadas -->
+
+                    <li class="nav-item">
+                        <!-- Define um item individual da lista de navegação -->
+
+                        <a class="nav-link active" aria-current="page" href="#inicio"><i class="bi bi-house-fill"></i>
+                            Início </a>
+                        <!-- Link de navegação para a seção "Início", com ícone de casa e marcado como ativo -->
+
+                    </li>
+                    <!-- Fecha o item de navegação -->
+
+                    <li class="nav-item">
+                        <!-- Define outro item da lista de navegação -->
+
+                        <a class="nav-link" href="#portfolio"><i class="bi bi-collection-fill"></i> Portfólio </a>
+                        <!-- Link de navegação para a seção "Portfólio" com ícone de coleção -->
+
+                    </li>
+                    <!-- Fecha o item de navegação -->
+
+                    <li class="nav-item">
+                        <!-- Define outro item da lista de navegação -->
+
+                        <a class="nav-link" href="#curriculo"><i class="bi bi-file-text-fill"></i> Currículo </a>
+                        <!-- Link de navegação para a seção "Currículo" com ícone de documento -->
+
+                    </li>
+                    <!-- Fecha o item de navegação -->
+
+                    <li class="nav-item">
+                        <!-- Define outro item da lista de navegação -->
+
+                        <a class="nav-link" href="#redes"><i class="bi bi-globe-americas"></i> Redes Sociais </a>
+                        <!-- Link de navegação para a seção "Redes Sociais" com ícone de globo -->
+
+                    </li>
+                    <!-- Fecha o item de navegação -->
+
+                    <li class="nav-item">
+                        <!-- Define outro item da lista de navegação -->
+
+                        <a class="nav-link" href="#contato"><i class="bi bi-whatsapp"></i> Contato WhatsApp</a>
+                        <!-- Link de navegação para a seção "Contato" com ícone do WhatsApp -->
+
+                    </li>
+                    <!-- Fecha o item de navegação -->
+
+                </ul>
+                <!-- Fecha a lista de itens de navegação -->
+
+            </div>
+            <!-- Fecha a seção colapsável do menu -->
+
+        </div>
+        <!-- Fecha o contêiner da barra de navegação -->
+
+    </nav>
+    <!-- Fecha a barra de navegação -->
+
+    <main class="container mt-5 mb-5">
+        <!-- Inicia o conteúdo principal da página com um contêiner Bootstrap e margens superior/inferior de 5 -->
+
+        <section id="inicio" class="pt-5">
+            <!-- Define a seção "Início" com ID "inicio" e padding superior de 5 -->
+
+            <h2>Bem-vindo(a)!</h2>
+            <!-- Título da seção "Início" como um cabeçalho de nível 2 -->
+
+            <p>
+                Olá! Meu nome é [vanusa] e sou [Micro Empreendedora]. Este espaço é dedicado a apresentar meu trabalho,
+                minhas experiências e minhas habilidades.
+                Navegue pelas seções para conhecer mais sobre meu portfólio, meu currículo e como entrar em contato.
+            </p>
+            <!-- Parágrafo com uma introdução personalizada do usuário, descrevendo sua profissão e propósito do site -->
+
+            <hr>
+            <!-- Adiciona uma linha horizontal para separar seções -->
+
+        </section>
+        <!-- Fecha a seção "Início" -->
+
+        <section id="portfolio" class="pt-5">
+            <!-- Define a seção "Portfólio" com ID "portfolio" e padding superior de 5 -->
+
+            <h2>Portfólio</h2>
+            <!-- Título da seção "Portfólio" como um cabeçalho de nível 2 -->
+
+            <p>
+                Aqui você encontrará uma seleção dos meus principais projetos e trabalhos realizados.
+            </p>
+            <!-- Parágrafo introdutório sobre o conteúdo da seção "Portfólio" -->
+
+            <div class="row">
+                <!-- Inicia uma linha Bootstrap para organizar os projetos em uma grade -->
+
+                <div class="col-md-6 col-lg-4 mb-3">
+                    <!-- Define uma coluna responsiva (metade da largura em telas médias, um terço em telas grandes) com margem inferior -->
+
+                    <div class="card">
+                        <!-- Cria um cartão Bootstrap para exibir informações de um projeto -->
+
+                        <div class="card-body">
+                            <!-- Define o corpo do cartão, onde o conteúdo do projeto será exibido -->
+
+                            <h5 class="card-title">Crochê 1</h5>
+                            <!-- Título do projeto 1 como um cabeçalho de nível 5 -->
+
+                            <p class="card-text">Uma verdadeira terapia 1.</p>
+                            <!-- Parágrafo com uma breve descrição do projeto 1 -->
+
+                        </div>
+                        <!-- Fecha o corpo do cartão -->
+
+                    </div>
+                    <!-- Fecha o cartão -->
+
+                </div>
+                <!-- Fecha a coluna do projeto 1 -->
+
+                <div class="col-md-6 col-lg-4 mb-3">
+                    <!-- Define outra coluna responsiva para o projeto 2 -->
+
+                    <div class="card">
+                        <!-- Cria outro cartão Bootstrap para o projeto 2 -->
+
+                        <div class="card-body">
+                            <!-- Define o corpo do cartão do projeto 2 -->
+
+                            <h5 class="card-title">Rosa do Deserto 2</h5>
+                            <!-- Título do projeto 2 -->
+
+                            <p class="card-text">Uma paixão 2.</p>
+                            <!-- Descrição do projeto 2 -->
+
+                        </div>
+                        <!-- Fecha o corpo do cartão -->
+
+                    </div>
+                    <!-- Fecha o cartão -->
+
+                </div>
+                <!-- Fecha a coluna do projeto 2 -->
+
+                <div class="col-md-6 col-lg-4 mb-3">
+                    <!-- Define outra coluna responsiva para o projeto 3 -->
+
+                    <div class="card">
+                        <!-- Cria outro cartão Bootstrap para o projeto 3 -->
+
+                        <div class="card-body">
+                            <!-- Define o corpo do cartão do projeto 3 -->
+
+                            <h5 class="card-title">Algo a ser pensado 3</h5>
+                            <!-- Título do projeto 3 -->
+
+                            <p class="card-text">.......3.</p>
+                            <!-- Descrição do projeto 3 -->
+
+                        </div>
+                        <!-- Fecha o corpo do cartão -->
+
+                    </div>
+                    <!-- Fecha o cartão -->
+
+                </div>
+                <!-- Fecha a coluna do projeto 3 -->
+
+            </div>
+            <!-- Fecha a linha da grade de projetos -->
+
+            <hr>
+            <!-- Adiciona uma linha horizontal para separar seções -->
+
+        </section>
+        <!-- Fecha a seção "Portfólio" -->
+
+        <section id="curriculo" class="pt-5">
+            <!-- Define a seção "Currículo" com ID "curriculo" e padding superior de 5 -->
+
+            <h2>Currículo</h2>
+            <!-- Título da seção "Currículo" como um cabeçalho de nível 2 -->
+
+            <p>
+                Abaixo estão minhas principais qualificações, experiências profissionais e formação acadêmica.
+            </p>
+            <!-- Parágrafo introdutório sobre o conteúdo da seção "Currículo" -->
+
+            <h4>leva tempo para adquirir experiencia</h4>
+            <!-- Subtítulo para a seção de experiências profissionais -->
+
+            <ul>
+                <!-- Inicia uma lista não ordenada para as experiências profissionais -->
+
+                <li><strong>[Nome da Empresa]</strong> - [Cargo] ([Agsto/2025Início] - [setembro/2025 Fim ou
+                    Atual])
+                    <!-- Item da lista com o nome da empresa, cargo e período de atuação -->
+
+                    <ul>
+                        <!-- Inicia uma lista aninhada para as responsabilidades do cargo -->
+
+                        <li>Descrição das responsabilidades e conquistas.</li>
+                        <!-- Item da lista com uma descrição das responsabilidades -->
+
+                        <li>Outra descrição.</li>
+                        <!-- Outro item com uma descrição adicional -->
+
+                    </ul>
+                    <!-- Fecha a lista aninhada -->
+
+                </li>
+                <!-- Fecha o item da experiência profissional -->
+
+                <li><strong>[Outra Empresa]</strong> - [Cargo] ([Período])
+                    <!-- Outro item da lista com outra empresa, cargo e período -->
+
+                    <ul>
+                        <!-- Inicia outra lista aninhada para responsabilidades -->
+
+                        <li>Descrição...</li>
+                        <!-- Item com uma descrição das responsabilidades -->
+
+                    </ul>
+                    <!-- Fecha a lista aninhada -->
+
+                </li>
+                <!-- Fecha o item da experiência profissional -->
+
+            </ul>
+            <!-- Fecha a lista de experiências profissionais -->
+
+            <h4>Formação Acadêmica</h4>
+            <!-- Subtítulo para a seção de formação acadêmica -->
+
+            <ul>
+                <!-- Inicia uma lista não ordenada para a formação acadêmica -->
+
+                <li><strong>[Nome da Instituição]</strong> - [Nome do Curso] ([Ano de Conclusão])</li>
+                <!-- Item da lista com instituição, curso e ano de conclusão -->
+
+                <li><strong>[Outra Instituição]</strong> - [Nome do Curso] ([Ano de Conclusão])</li>
+                <!-- Outro item da lista com outra instituição, curso e ano -->
+
+            </ul>
+            <!-- Fecha a lista de formação acadêmica -->
+
+            <h4>Habilidades</h4>
+            <!-- Subtítulo para a seção de habilidades -->
+
+            <ul>
+                <!-- Inicia uma lista não ordenada para as habilidades -->
+
+                <li>Habilidade 1</li>
+                <!-- Item da lista com uma habilidade -->
+
+                <li>Habilidade 2</li>
+                <!-- Outro item com uma habilidade -->
+
+                <li>Ferramenta/Software</li>
+                <!-- Item com uma ferramenta ou software -->
+
+                <li>Idioma (Nível)</li>
+                <!-- Item com um idioma e seu nível de proficiência -->
+
+            </ul>
+            <!-- Fecha a lista de habilidades -->
+
+            <hr>
+            <!-- Adiciona uma linha horizontal para separar seções -->
+
+        </section>
+        <!-- Fecha a seção "Currículo" -->
+
+        <section id="redes" class="pt-5">
+            <!-- Define a seção "Redes Sociais" com ID "redes" e padding superior de 5 -->
+
+            <h2>Redes Sociais</h2>
+            <!-- Título da seção "Redes Sociais" como um cabeçalho de nível 2 -->
+
+            <p>
+                Conecte-se comigo através das minhas redes sociais profissionais e acompanhe meus trabalhos e
+                atualizações.
+            </p>
+            <!-- Parágrafo introdutório sobre as redes sociais -->
+
+            <div class="social-links-main">
+                <!-- Div para agrupar os links das redes sociais -->
+
+                <a href="[Link do seu LinkedIn]" target="_blank" class="btn btn-outline-primary me-2 mb-2"><i
+                        class="fab fa-linkedin me-1"></i> LinkedIn</a>
+                <!-- Botão com link para o LinkedIn, que abre em nova aba, com ícone e estilo Bootstrap -->
+
+                <a href="[Link do seu GitHub]" target="_blank" class="btn btn-outline-dark me-2 mb-2"><i
+                        class="fab fa-github me-1"></i> GitHub</a>
+                <!-- Botão com link para o GitHub, que abre em nova aba, com ícone e estilo Bootstrap -->
+
+                <a href="[Link do seu Instagram Profissional]" target="_blank"
+                    class="btn btn-outline-danger me-2 mb-2"><i class="fab fa-instagram me-1"></i> Instagram</a>
+                <!-- Botão com link para o Instagram, que abre em nova aba, com ícone e estilo Bootstrap -->
+
+            </div>
+            <!-- Fecha a div dos links de redes sociais -->
+
+            <hr>
+            <!-- Adiciona uma linha horizontal para separar seções -->
+
+        </section>
+        <!-- Fecha a seção "Redes Sociais" -->
+
+        <section id="contato" class="pt-5">
+            <!-- Define a seção "Contato" com ID "contato" e padding superior de 5 -->
+
+            <h2>Contato</h2>
+            <!-- Título da seção "Contato" como um cabeçalho de nível 2 -->
+
+            <p>
+                Interessado em meus serviços ou quer discutir um projeto? Entre em contato através do formulário abaixo
+                ou pelos meus dados diretos.
+            </p>
+            <!-- Parágrafo introdutório sobre as opções de contato -->
+
+            <div class="row">
+                <!-- Inicia uma linha Bootstrap para organizar o conteúdo de contato -->
+
+                <div class="col-md-6">
+                    <!-- Define uma coluna que ocupa metade da largura em telas médias -->
+
+                    <h4>Informações de Contato</h4>
+                    <!-- Subtítulo para as informações de contato -->
+
+                    <p><i class="fas fa-envelope me-2"></i> <a
+                            href="mailto:[seu-email@dominio.com]">[vanusasantsilvavanusasilva@gmail.com]</a></p>
+                    <!-- Parágrafo com um link de e-mail clicável e ícone de envelope -->
+
+                    <p><i class="fas fa-phone me-2"></i> <a href="tel:+55[DDD][SeuNumero]">[+55 (062)985373801 ]</a>
+                    </p>
+                    <!-- Parágrafo com um link de telefone clicável e ícone de telefone -->
+
+                    <p><i class="fab fa-whatsapp me-2"></i> <a href="https://wa.me/55[DDD][SeuNumero]"
+                            target="_blank">[+55 (062) 985373801] (WhatsApp)</a></p>
+                    <!-- Parágrafo com um link para o WhatsApp, que abre em nova aba, com ícone -->
+
+                    <p><i class="fas fa-map-marker-alt me-2"></i> [Apareida de Goiânia] - [Goias], Brasil</p>
+                    <!-- Parágrafo com a localização do usuário e ícone de marcador de mapa -->
+
+                </div>
+                <!-- Fecha a coluna de informações de contato -->
+
+            </div>
+            <!-- Fecha a linha da seção de contato -->
+
+        </section>
+        <!-- Fecha a seção "Contato" -->
+
+    </main>
+    <!-- Fecha o conteúdo principal -->
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <!-- Define o rodapé com fundo escuro, texto branco, centralizado e padding vertical de 4 -->
+
+        <div class="container">
+            <!-- Contêiner Bootstrap para centralizar e limitar a largura do conteúdo do rodapé -->
+
+            <p class="mb-2">Redes Sociais:</p>
+            <!-- Parágrafo que introduz os links de redes sociais no rodapé -->
+
+            <div class="footer-social-links mb-3">
+                <!-- Div para agrupar os links de redes sociais no rodapé -->
+
+                <a href="[Link do seu Instagram]" target="_blank" class="text-white mx-2" aria-label="Instagram">
+                    <i class="bi bi-instagram fa-2x"></i>
+                </a>
+                <!-- Link para o Instagram no rodapé, com ícone grande e descrição para acessibilidade -->
+
+                <a href="[Link do seu Facebook]" target="_blank" class="text-white mx-2" aria-label="Facebook">
+                    <i class="bi bi-facebook fa-2x"></i>
+                </a>
+                <!-- Link para o Facebook no rodapé, com ícone grande e descrição para acessibilidade -->
+
+                <a href="https://wa.me/55[DDD][SeuNumero]" target="_blank" class="text-white mx-2"
+                    aria-label="WhatsApp">
+                    <i class="bi bi-whatsapp fa-2x"></i>
+                </a>
+                <!-- Link para o WhatsApp no rodapé, com ícone grande e descrição para acessibilidade -->
+
+            </div>
+            <!-- Fecha a div dos links de redes sociais no rodapé -->
+
+            <p class="mb-0">&copy; 2025 - Todos os direitos reservados.</p>
+            <!-- Parágrafo com a informação de direitos autorais para o ano de 2025 -->
+
+        </div>
+        <!-- Fecha o contêiner do rodapé -->
+
+    </footer>
+    <!-- Fecha o rodapé -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Inclui o arquivo JavaScript do Bootstrap 5.3.8 a partir de um CDN para funcionalidades interativas -->
+
+</body>
+<!-- Fecha o corpo do documento -->
+
+</html>
+<!-- Fecha o documento HTML -->
